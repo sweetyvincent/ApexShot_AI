@@ -1,6 +1,6 @@
 # ApexShot AI: NBA Spatial Shot Quality & Defensive Contest Modeling Engine
 
-**Live Deploy Link**: [https://sweetyvincent.github.io/APEXSHOT-AI/](https://sweetyvincent.github.io/APEXSHOT-AI/)
+**Live Deploy Link**: [https://sweetyvincent.github.io/ApexShot_AI/](https://sweetyvincent.github.io/ApexShot_AI/)
 
 ApexShot AI is an advanced sports analytics application and predictive engine designed to evaluate shot quality, shooter talent, and defensive contest impact using spatial and contextual player tracking logs. 
 
@@ -70,8 +70,8 @@ Ensure you have **Node.js** (v18+) and **Python** (3.9+) installed on your machi
 ### 2. Setup the Repository
 Clone the project and navigate into the root directory:
 ```bash
-git clone https://github.com/sweetyvincent/APEXSHOT-AI.git
-cd APEXSHOT-AI
+git clone https://github.com/sweetyvincent/ApexShot_AI.git
+cd ApexShot_AI
 ```
 
 ### 3. Install Frontend Dependencies
